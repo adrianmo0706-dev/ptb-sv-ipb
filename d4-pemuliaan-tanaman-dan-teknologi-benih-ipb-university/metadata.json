@@ -1,0 +1,6 @@
+{
+  "name": "D4 Pemuliaan Tanaman dan Teknologi Benih IPB University",
+  "description": "Website Program Studi Sarjana Terapan Pemuliaan Tanaman dan Teknologi Benih, Sekolah Vokasi IPB University. Pencetak ahli perakitan varietas unggul dan teknologi benih Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700;850&family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Outfit", "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-blue: #0c5132;
+  --color-brand-blue-dark: #073b24;
+  --color-brand-green: #0c5132;
+  --color-brand-green-light: #16a34a;
+  --color-brand-green-dark: #052618;
+  --color-brand-gold: #d4af37;
+  --color-brand-gold-pale: #fcf9ee;
+}
+
+@layer utilities {
+  /* Scroll behavior and layout helpers */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Glassmorphism card styles */
+  .glass-card {
+    background-color: rgba(255, 255, 255, 0.84);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(229, 231, 235, 0.6);
+  }
+  
+  .dark .glass-card {
+    background-color: rgba(17, 24, 39, 0.84);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(55, 65, 81, 0.4);
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #475569;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
